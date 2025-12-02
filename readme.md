@@ -29,7 +29,7 @@ DateHelper intelligently detects, normalizes, and validates dates coming from fo
 ## 🚀 Installation
 
 ```bash
-composer require fadyreda99/date-helper
+composer require fadyreda99/laravel-date-helper
 ```
 
 Laravel automatically discovers the service provider.
@@ -41,20 +41,13 @@ Laravel automatically discovers the service provider.
 ### 1️⃣ Static Usage
 
 ```php
+
 use Fadyreda99\DateHelper\DateHelper;
 
 $date = DateHelper::toMysqlDate('٠٣/٠٤/٢٠٢٤');
 // "2024-04-03"
 ```
 
----
-
-### 2️⃣ Optional Global Helper
-
-```php
-$date = toMysqlDate('03/04/2024');
-// "2024-04-03"
-```
 
 ---
 
@@ -109,7 +102,18 @@ class MyController
 ### Natural Language Fallback:
 - "today"  
 - "yesterday"  
-- "next Monday"  
+- "tomorrow"  
+- "next week"  
+- "next month"  
+- "last week"  
+- "last month"  
+- "in 2 days"  
+- "in 3 weeks"  
+- "-1 day"  
+- "+1 day"  
+- "+2 months"  
+- "last friday"  
+- "next tuesday"  
 
 ---
 
@@ -169,21 +173,6 @@ null
 - No warnings  
 - Safe for forms, DTOs, models, imports
 
----
-
-## 🧪 Testing
-
-Run tests with:
-
-```bash
-php artisan test
-```
-
-or:
-
-```bash
-vendor/bin/phpunit
-```
 
 ---
 
